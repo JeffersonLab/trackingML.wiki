@@ -12,7 +12,7 @@ Time: 15:30-16:30
 * Google Cloud
 * ODU Summer Student
 3. Project Updates
-6. Next meeting
-7. AOB
+4. Next meeting
+5. AOB
 
 
