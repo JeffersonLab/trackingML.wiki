@@ -11,9 +11,7 @@ Time: 15:30-16:30
 * Multi-group server
 * Google Cloud
 * ODU Summer Student
-3. Update - Shankar
-4. Update - Gagik
-5. Update - David
+3. Project Updates
 6. Next meeting
 7. AOB
 
