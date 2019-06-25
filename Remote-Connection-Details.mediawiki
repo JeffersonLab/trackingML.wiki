@@ -1,0 +1,22 @@
+== Remote Connection Details ==
+You can connect using [https://bluejeans.com/303479901 BlueJeans Video conferencing (ID: 303 479 901)].
+
+# Make sure you have created a BlueJeans account via your JLab CUE account using this link:
+#* [http://jlab.bluejeans.com http://jlab.bluejeans.com]  (You should only need to do this once)
+#:<br>
+# '''Meeting ID: 303 479 901 '''
+#* (you may need to type this in, depending how you connect)
+#:<br>
+# If connecting via '''Web Browser''': click this link (no passcode is needed):
+#* https://bluejeans.com/949429419
+#:<br>
+# If connecting via '''iOS''' or '''Android App''':
+#* Use your JLab e-mail address to log in and then enter the meeting ID given above to join the meeting
+#:<br>
+# If connecting via '''Phone''': Dial one of the following numbers and then enter the meeting ID above and hit "#" or "##"
+#* Dial: (408) 740-7256 (US or Canada only)
+#* or, [http://bluejeans.com/numbers List of International Numbers]
+#:<br>
+# If connecting via '''Polycom unit''':
+#* Dial 199.48.152.152 or bjn.vc
+#* Enter meeting ID above
