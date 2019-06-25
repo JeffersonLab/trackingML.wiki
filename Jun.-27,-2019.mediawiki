@@ -6,4 +6,9 @@ Location: CC F324-325
 Video Conference: [https://bluejeans.com/303479901]   ([[Remote Connection Details|connection details]])
 
 == Agenda ==
-
+# Previous meeting: [[Apr. 25, 2019]]
+# GPU Benchmarking (Thomas B.)
+# Update from Gagik (Gagik G.)
+# Update from David (David L.)
+# Next Meeting
+# AOT
