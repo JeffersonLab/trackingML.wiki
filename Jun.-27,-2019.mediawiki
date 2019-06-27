@@ -9,6 +9,6 @@ Video Conference: [https://bluejeans.com/303479901]   ([[Remote Connection Detai
 # Previous meeting: [[Apr. 25, 2019]]
 # GPU Benchmarking (Thomas B.)
 # Update from Gagik (Gagik G.)
-# Update from David (David L.)
+# [https://docs.google.com/presentation/d/1tBTgfJ5eLEOPnO2nmah_uW-ZMNcNuFLjohvUzeeVB40/edit?usp=sharing Update from David] (David L.)
 # Next Meeting
 # AOT
